@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DebugMod", "DebugMod\DebugMod.csproj", "{8B0E66F8-E9F5-4FA6-BDAF-CFE9A569FB7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		IL2CPP|Any CPU = IL2CPP|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B0E66F8-E9F5-4FA6-BDAF-CFE9A569FB7E}.IL2CPP|Any CPU.ActiveCfg = IL2CPP|x64
+		{8B0E66F8-E9F5-4FA6-BDAF-CFE9A569FB7E}.IL2CPP|Any CPU.Build.0 = IL2CPP|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69B20884-99BE-43C5-90DC-B4993D56507B}
+	EndGlobalSection
+EndGlobal

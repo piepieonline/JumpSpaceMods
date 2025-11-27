@@ -1,0 +1,39 @@
+<Project>
+    <PropertyGroup>
+        <Platforms>x64</Platforms>
+        <Configurations>IL2CPP</Configurations>
+        <RunPostBuildEvent>Always</RunPostBuildEvent>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)'=='IL2CPP'">
+        <TargetFramework>net6.0</TargetFramework>
+        <MelonPath Condition="!$([System.OperatingSystem]::IsLinux())">D:/Game Modding/r2modman/_Data/JumpSpace/profiles/LocalDevelopment/</MelonPath>
+    </PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="Il2Cppmscorlib">
+			<HintPath>$(MelonPath)MelonLoader/Il2CppAssemblies/Il2Cppmscorlib.dll</HintPath>
+		</Reference>
+		<Reference Include="Il2CppInterop.Common">
+			<HintPath>$(MelonPath)MelonLoader/net6/Il2CppInterop.Common.dll</HintPath>
+		</Reference>
+		<Reference Include="Il2CppInterop.Runtime">
+			<HintPath>$(MelonPath)MelonLoader/net6/Il2CppInterop.Runtime.dll</HintPath>
+		</Reference>
+		<Reference Include="Il2CppSystem.Core">
+			<HintPath>$(MelonPath)MelonLoader/Il2CppAssemblies/Il2CppSystem.Core.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine.CoreModule">
+			<HintPath>$(MelonPath)MelonLoader/Il2CppAssemblies/UnityEngine.CoreModule.dll</HintPath>
+		</Reference>
+		<Reference Include="0Harmony">
+			<HintPath>$(MelonPath)MelonLoader/net6/0Harmony.dll</HintPath>
+		</Reference>
+		<Reference Include="Assembly-CSharp">
+			<HintPath>$(MelonPath)MelonLoader/Il2CppAssemblies/Assembly-CSharp.dll</HintPath>
+		</Reference>
+		<Reference Include="MelonLoader">
+			<HintPath>$(MelonPath)MelonLoader/net6/MelonLoader.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>
